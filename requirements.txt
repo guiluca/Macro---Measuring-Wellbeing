@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+pingouin
+skimpy
+lets-plot
+openpyxl
+watermark
+ipykernel
